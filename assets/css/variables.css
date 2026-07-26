@@ -1,0 +1,34 @@
+:root{
+
+    /* Colors */
+
+    --primary:#3B82F6;
+    --primary-light:#60A5FA;
+
+    --danger:#EF4444;
+    --warning:#F59E0B;
+    --success:#22C55E;
+
+    --bg:#081220;
+    --bg2:#101C2F;
+
+    --card:#162336;
+    --card2:#1E2E45;
+
+    --text:#F8FAFC;
+    --text2:#94A3B8;
+
+    --border:rgba(255,255,255,.08);
+
+    /* Radius */
+
+    --radius:20px;
+
+    /* Shadow */
+
+    --shadow:0 15px 40px rgba(0,0,0,.25);
+
+    /* Transition */
+
+    --transition:.3s ease;
+}

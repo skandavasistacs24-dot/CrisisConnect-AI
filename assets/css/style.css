@@ -1,0 +1,902 @@
+/* =====================================
+   CrisisConnect AI
+   Main CSS File
+===================================== */
+
+
+/* Base */
+@import url("variables.css");
+@import url("reset.css");
+
+
+/* Layout */
+@import url("layout.css");
+
+
+/* Components */
+@import url("components.css");
+
+
+/* Animations */
+@import url("animations.css");
+
+
+/* Responsive */
+@import url("responsive.css");
+
+
+
+/* Common Pages */
+@import url("sidebar.css");
+@import url("navbar.css");
+
+
+
+/* Dashboard Modules */
+@import url("dashboard.css");
+
+
+
+/* Forms */
+@import url("forms.css");
+
+
+
+/* Role Dashboards */
+@import url("volunteer.css");
+@import url("ngo.css");
+@import url("admin.css");
+
+
+@import url("login.css");
+
+/* Map */
+@import url("map.css");
+
+
+
+/* AI Chatbot */
+@import url("chatbot.css");
+
+
+
+/* =====================================
+   Global Fixes
+===================================== */
+
+
+*{
+
+box-sizing:border-box;
+
+}
+
+
+
+html{
+
+scroll-behavior:smooth;
+
+}
+
+
+
+body{
+
+margin:0;
+
+min-height:100vh;
+
+font-family:
+"Inter",
+"Segoe UI",
+Arial,
+sans-serif;
+
+background:
+linear-gradient(
+135deg,
+#07111f,
+#13233d
+);
+
+color:white;
+
+overflow-x:hidden;
+
+}
+
+
+
+a{
+
+text-decoration:none;
+
+color:inherit;
+
+}
+
+
+
+button,
+input,
+textarea,
+select{
+
+font-family:inherit;
+
+}
+
+
+
+img{
+
+max-width:100%;
+
+display:block;
+
+}
+
+
+
+/* =====================================
+   Common Utility Classes
+===================================== */
+
+
+.hidden{
+
+display:none !important;
+
+}
+
+
+
+.flex{
+
+display:flex;
+
+}
+
+
+
+.center{
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+}
+
+
+
+/* =====================================
+   Page Container Fix
+===================================== */
+
+
+.main-content{
+
+margin-left:260px;
+
+padding:
+
+100px 30px 30px;
+
+min-height:100vh;
+
+}
+
+
+
+/* =====================================
+   Grid System
+===================================== */
+
+
+.grid-2{
+
+display:grid;
+
+grid-template-columns:
+
+repeat(2,1fr);
+
+gap:25px;
+
+}
+
+
+
+.grid-4{
+
+display:grid;
+
+grid-template-columns:
+
+repeat(4,1fr);
+
+gap:20px;
+
+}
+
+
+
+/* =====================================
+   Glass Card
+===================================== */
+
+
+.panel,
+.stat-card{
+
+background:
+
+rgba(255,255,255,0.08);
+
+border:
+
+1px solid rgba(255,255,255,0.12);
+
+backdrop-filter:
+
+blur(18px);
+
+border-radius:24px;
+
+box-shadow:
+
+0 20px 40px rgba(0,0,0,0.25);
+
+}
+
+
+
+/* =====================================
+   Buttons
+===================================== */
+
+
+.btn{
+
+border:none;
+
+cursor:pointer;
+
+padding:
+
+12px 24px;
+
+border-radius:30px;
+
+font-weight:600;
+
+transition:.3s;
+
+}
+
+
+
+.btn:hover{
+
+transform:translateY(-3px);
+
+}
+
+
+
+.btn-primary{
+
+background:
+
+linear-gradient(
+135deg,
+#06b6d4,
+#2563eb
+);
+
+color:white;
+
+}
+
+
+
+.btn-danger{
+
+background:
+
+linear-gradient(
+135deg,
+#ef4444,
+#f97316
+);
+
+color:white;
+
+}
+
+
+
+/* =====================================
+   Mobile Fix
+===================================== */
+
+
+@media(max-width:900px){
+
+
+.main-content{
+
+margin-left:0;
+
+padding:90px 20px 20px;
+
+}
+
+
+.grid-2,
+.grid-4{
+
+grid-template-columns:1fr;
+
+}
+
+
+}
+/* ================================
+   LOGIN / AUTH PAGE
+================================ */
+
+
+.auth-page{
+
+    min-height:calc(100vh - 80px);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:40px;
+
+}
+
+
+
+.auth-card{
+
+    width:420px;
+
+    padding:40px;
+
+    border-radius:25px;
+
+}
+
+
+
+.glass{
+
+    background:
+    rgba(255,255,255,0.08);
+
+    border:
+
+    1px solid rgba(255,255,255,0.15);
+
+    backdrop-filter:blur(20px);
+
+    box-shadow:
+    0 20px 50px rgba(0,0,0,0.35);
+
+}
+
+
+
+.auth-card h1{
+
+    font-size:42px;
+
+    margin-bottom:25px;
+
+}
+
+
+
+.auth-form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+
+
+.auth-form label{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:8px;
+
+    color:white;
+
+}
+
+
+
+.auth-form input{
+
+    padding:14px;
+
+    border-radius:12px;
+
+    border:1px solid rgba(255,255,255,0.2);
+
+    background:
+
+    rgba(255,255,255,0.1);
+
+    color:white;
+
+}
+
+
+
+.auth-form input:focus{
+
+    outline:none;
+
+    border-color:#38bdf8;
+
+}
+
+
+
+.button{
+
+    padding:14px 25px;
+
+    border-radius:30px;
+
+    border:none;
+
+    cursor:pointer;
+
+}
+
+
+
+.button-primary{
+
+    background:
+
+    linear-gradient(
+    135deg,
+    #06b6d4,
+    #2563eb
+    );
+
+    color:white;
+
+    font-weight:700;
+
+}
+
+
+
+.auth-link{
+
+    margin-top:20px;
+
+    color:#cbd5e1;
+
+}
+
+
+
+.auth-link a{
+
+    color:#38bdf8;
+
+}
+/* ===========================
+   GLOBAL
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Inter, sans-serif;
+    background:#08111f;
+    color:#fff;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+header{
+    width:100%;
+    position:fixed;
+    top:0;
+    left:0;
+    padding:18px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(8,17,31,.85);
+    backdrop-filter:blur(18px);
+    z-index:100;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#4da3ff;
+    text-decoration:none;
+}
+
+nav{
+    display:flex;
+    gap:30px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#4da3ff;
+}
+
+/* ===========================
+   HERO
+=========================== */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:130px 8%;
+    gap:80px;
+}
+
+.hero-left{
+    flex:1;
+}
+
+.hero-tag{
+    display:inline-block;
+    padding:10px 18px;
+    background:#133257;
+    border-radius:30px;
+    color:#6fb7ff;
+    margin-bottom:25px;
+}
+
+.hero h1{
+    font-size:64px;
+    line-height:1.1;
+    margin-bottom:25px;
+}
+
+.hero h1 span{
+    color:#4da3ff;
+}
+
+.hero p{
+    font-size:20px;
+    color:#c9d5e7;
+    line-height:1.7;
+    margin-bottom:40px;
+}
+
+.hero-buttons{
+    display:flex;
+    gap:20px;
+}
+
+.btn{
+    padding:16px 35px;
+    border-radius:12px;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn-primary{
+    background:#2563eb;
+    color:white;
+}
+
+.btn-primary:hover{
+    transform:translateY(-3px);
+}
+
+.btn-secondary{
+    border:2px solid #2563eb;
+    color:#4da3ff;
+}
+
+.btn-secondary:hover{
+    background:#2563eb;
+    color:white;
+}
+
+/* ===========================
+   HERO CARD
+=========================== */
+
+.hero-right{
+    flex:1;
+    display:flex;
+    justify-content:center;
+}
+
+.dashboard-card{
+    width:520px;
+    height:360px;
+    border-radius:25px;
+    background:#132338;
+    border:1px solid rgba(255,255,255,.1);
+    box-shadow:0 30px 60px rgba(0,0,0,.45);
+    padding:25px;
+}
+
+.card-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:18px;
+}
+
+.card-box{
+    height:120px;
+    border-radius:18px;
+}
+
+.card-box:nth-child(1){
+    background:#2c5577;
+}
+
+.card-box:nth-child(2){
+    background:#33457a;
+}
+
+.card-box:nth-child(3){
+    background:#225362;
+}
+
+.card-box:nth-child(4){
+    background:#534651;
+}
+
+/* ===========================
+   FEATURES
+=========================== */
+
+.features{
+    padding:100px 8%;
+}
+
+.features-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.feature-card{
+    background:#132338;
+    border-radius:20px;
+    padding:30px;
+    transition:.3s;
+}
+
+.feature-card:hover{
+    transform:translateY(-8px);
+}
+
+.feature-card h3{
+    margin:20px 0;
+}
+
+.feature-card p{
+    color:#c8d3e3;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:900px){
+
+.hero{
+    flex-direction:column;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:46px;
+}
+
+.hero-buttons{
+    justify-content:center;
+}
+
+.dashboard-card{
+    width:100%;
+}
+}
+/* ================= HERO HIGHLIGHTS ================= */
+
+.hero-highlights{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:18px;
+    margin-top:35px;
+}
+
+.hero-chip{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:18px;
+
+    border-radius:18px;
+
+    background:rgba(255,255,255,.06);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    backdrop-filter:blur(15px);
+
+    transition:.35s;
+
+    cursor:pointer;
+
+}
+
+.hero-chip:hover{
+
+    transform:translateY(-8px);
+
+    border-color:#2563eb;
+
+    box-shadow:0 20px 40px rgba(37,99,235,.25);
+
+}
+
+.chip-icon{
+
+    width:52px;
+
+    height:52px;
+
+    border-radius:14px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:24px;
+
+    background:linear-gradient(135deg,#2563eb,#38bdf8);
+
+}
+
+.hero-chip h4{
+
+    margin:0;
+
+    color:white;
+
+    font-size:17px;
+
+    font-weight:700;
+
+}
+
+.hero-chip p{
+
+    margin-top:4px;
+
+    color:#b8c3d6;
+
+    font-size:13px;
+
+    line-height:1.4;
+
+}
+
+@media(max-width:900px){
+
+.hero-highlights{
+
+grid-template-columns:1fr;
+
+}
+
+}
+/* ==========================
+   ROLE SECTION
+========================== */
+
+.role-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+    margin-top:50px;
+}
+
+.role-card{
+    background:rgba(255,255,255,.06);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,.1);
+    border-radius:20px;
+    padding:30px;
+    transition:.35s ease;
+    display:flex;
+    flex-direction:column;
+}
+
+.role-card:hover{
+    transform:translateY(-8px);
+    border-color:#3b82f6;
+    box-shadow:0 20px 40px rgba(59,130,246,.25);
+}
+
+.role-card h3{
+    font-size:28px;
+    margin-bottom:15px;
+    color:#ffffff;
+}
+
+.role-card p{
+    color:#cbd5e1;
+    line-height:1.7;
+    margin-bottom:25px;
+}
+
+.role-card a{
+    margin-top:auto;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    text-decoration:none;
+    padding:12px 22px;
+    border-radius:12px;
+    background:#2563eb;
+    color:white;
+    font-weight:600;
+    transition:.3s;
+}
+
+.role-card a:hover{
+    background:#1d4ed8;
+}
+
+.glass{
+    background:rgba(255,255,255,.05);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,.08);
+}

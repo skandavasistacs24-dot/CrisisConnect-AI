@@ -1,0 +1,88 @@
+# -------------------------
+# Logs
+# -------------------------
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+firebase-debug.log*
+firebase-debug.*.log*
+
+# -------------------------
+# Environment Variables
+# -------------------------
+.env
+.env.*
+!.env.example
+
+# -------------------------
+# Firebase
+# -------------------------
+.firebase/
+
+# Uncomment if every developer should use their own Firebase project
+# .firebaserc
+
+# -------------------------
+# Runtime Data
+# -------------------------
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# -------------------------
+# Coverage
+# -------------------------
+coverage
+.nyc_output
+
+# -------------------------
+# Build Output
+# -------------------------
+dist/
+build/
+.next/
+out/
+
+# -------------------------
+# Dependency Directories
+# -------------------------
+node_modules/
+bower_components/
+
+# -------------------------
+# Optional Caches
+# -------------------------
+.npm
+.eslintcache
+.yarn-integrity
+
+# -------------------------
+# History
+# -------------------------
+.node_repl_history
+
+# -------------------------
+# Compiled Files
+# -------------------------
+.lock-wscript
+build/Release
+*.tgz
+
+# -------------------------
+# VS Code
+# -------------------------
+.vscode/
+
+# -------------------------
+# OS Files
+# -------------------------
+.DS_Store
+Thumbs.db
+
+# -------------------------
+# Firebase Data Connect
+# -------------------------
+.dataconnect/

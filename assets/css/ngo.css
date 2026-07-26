@@ -1,0 +1,58 @@
+/* NGO Dashboard */
+
+
+.resource-card{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+
+
+.stock-good{
+
+    color:#22c55e;
+
+}
+
+
+.stock-warning{
+
+    color:#f59e0b;
+
+}
+
+
+.stock-danger{
+
+    color:#ef4444;
+
+}
+
+
+.resource-progress{
+
+    height:8px;
+
+    background:#1e293b;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+}
+
+
+.resource-progress span{
+
+    display:block;
+
+    height:100%;
+
+    background:#2563eb;
+
+}

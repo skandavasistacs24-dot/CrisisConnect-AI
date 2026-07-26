@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>
+CrisisConnect AI | Command Center
+</title>
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+
+<link rel="stylesheet" href="../assets/css/style.css">
+
+
+<link 
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+rel="stylesheet">
+
+
+</head>
+
+
+<body>
+
+
+<!-- SIDEBAR -->
+
+<aside class="sidebar">
+
+
+<div>
+
+
+<div class="logo">
+
+
+<div class="logo-icon">
+
+<i class="fa-solid fa-shield-heart"></i>
+
+</div>
+
+
+<div>
+
+<h2>
+CrisisConnect
+</h2>
+
+<p>
+AI Response System
+</p>
+
+</div>
+
+
+</div>
+
+
+
+<nav class="menu">
+
+
+<a class="active">
+
+<i class="fa-solid fa-house"></i>
+
+Dashboard
+
+</a>
+
+
+
+<a href="request-help.html">
+
+<i class="fa-solid fa-triangle-exclamation"></i>
+
+Emergency
+
+</a>
+
+
+
+<a href="map.html">
+
+<i class="fa-solid fa-map"></i>
+
+Live Map
+
+</a>
+
+
+
+<a href="volunteer.html">
+
+<i class="fa-solid fa-user-group"></i>
+
+Volunteers
+
+</a>
+
+
+
+<a href="ngo.html">
+
+<i class="fa-solid fa-building"></i>
+
+NGO Network
+
+</a>
+
+
+
+<a href="admin.html">
+
+<i class="fa-solid fa-chart-line"></i>
+
+Analytics
+
+</a>
+
+
+
+<a>
+
+<i class="fa-solid fa-robot"></i>
+
+AI Assistant
+
+</a>
+
+
+</nav>
+
+
+</div>
+
+
+
+
+<div class="user-card">
+
+
+<div class="avatar">
+
+S
+
+</div>
+
+
+<div>
+
+<strong id="loggedUserName">
+
+Loading...
+
+</strong>
+
+
+<p id="loggedUserRole">
+
+Citizen
+
+</p>
+
+
+</div>
+
+
+</div>
+
+
+
+</aside>
+
+
+
+
+
+
+<!-- TOP NAVBAR -->
+
+
+<header class="topbar">
+
+
+<div class="search">
+
+
+<i class="fa-solid fa-search"></i>
+
+
+<input 
+placeholder="Search emergencies..."
+>
+
+
+</div>
+
+
+
+<div class="nav-right">
+
+
+<div class="nav-icon">
+
+<i class="fa-solid fa-bell"></i>
+
+</div>
+
+
+<div class="nav-icon">
+
+<i class="fa-solid fa-moon"></i>
+
+</div>
+
+
+
+<button 
+id="logoutBtn"
+class="btn btn-danger"
+>
+
+Logout
+
+</button>
+
+
+</div>
+
+
+</header>
+
+
+
+
+
+
+
+<!-- MAIN CONTENT -->
+
+
+<main class="main-content">
+
+
+
+<section class="dashboard-header">
+
+
+<div>
+
+
+<p class="eyebrow">
+
+Emergency Operations Center
+
+</p>
+
+
+<h1>
+
+Welcome back,
+
+<span id="heroUserName">
+
+Citizen
+
+</span>
+
+</h1>
+
+
+<p>
+
+Monitor emergencies, volunteers, NGOs and AI rescue operations.
+
+</p>
+
+
+</div>
+
+
+
+<button class="btn btn-danger pulse">
+
+🚨 Emergency Alert
+
+</button>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- STAT CARDS -->
+
+
+<section class="grid-4">
+
+
+
+<div class="stat-card">
+
+
+<div class="stat-icon red">
+
+<i class="fa-solid fa-triangle-exclamation"></i>
+
+</div>
+
+
+<h2>
+
+24
+
+</h2>
+
+
+<p>
+
+Active Emergencies
+
+</p>
+
+
+</div>
+
+
+
+
+<div class="stat-card">
+
+
+<div class="stat-icon blue">
+
+<i class="fa-solid fa-user-group"></i>
+
+</div>
+
+
+<h2>
+
+86
+
+</h2>
+
+
+<p>
+
+Volunteers Online
+
+</p>
+
+
+</div>
+
+
+
+
+<div class="stat-card">
+
+
+<div class="stat-icon green">
+
+<i class="fa-solid fa-building"></i>
+
+</div>
+
+
+<h2>
+
+32
+
+</h2>
+
+
+<p>
+
+NGOs Available
+
+</p>
+
+
+</div>
+
+
+
+
+<div class="stat-card">
+
+
+<div class="stat-icon orange">
+
+<i class="fa-solid fa-robot"></i>
+
+</div>
+
+
+<h2>
+
+98%
+
+</h2>
+
+
+<p>
+
+AI Accuracy
+
+</p>
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+<section class="grid-2">
+
+
+
+<div class="panel">
+
+
+<h2>
+
+🌍 Live Disaster Map
+
+</h2>
+
+
+
+<div class="map-surface">
+
+
+<div class="map-marker marker-hospital"></div>
+
+
+<div class="map-marker marker-police"></div>
+
+
+<div class="map-marker marker-fire"></div>
+
+
+<div class="map-marker marker-shelter"></div>
+
+
+<div class="map-marker marker-request"></div>
+
+
+
+</div>
+
+
+<p class="map-info">
+
+Real-time emergency locations
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+<div class="panel">
+
+
+<h2>
+
+🚨 Live Alerts
+
+</h2>
+
+
+
+<div class="alert-item">
+
+🔥 Fire Emergency
+
+<br>
+
+Bangalore
+
+</div>
+
+
+
+
+<div class="alert-item">
+
+🌊 Flood Warning
+
+<br>
+
+Mysore
+
+</div>
+
+
+
+
+<div class="alert-item">
+
+🚑 Medical Rescue
+
+<br>
+
+Whitefield
+
+</div>
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+<section class="grid-2">
+
+
+
+<div class="panel">
+
+
+<h2>
+
+📌 Rescue Timeline
+
+</h2>
+
+
+
+<ul class="timeline">
+
+
+<li>
+✓ Request Submitted
+</li>
+
+
+<li>
+✓ AI Analysis Completed
+</li>
+
+
+<li>
+✓ Volunteer Assigned
+</li>
+
+
+<li>
+○ Rescue Started
+</li>
+
+
+<li>
+○ Completed
+</li>
+
+
+</ul>
+
+
+
+</div>
+
+
+
+
+
+
+<div class="panel">
+
+
+<h2>
+
+🤖 Crisis AI Assistant
+
+</h2>
+
+
+
+<div class="chatbox">
+
+
+<div class="chat-bubble ai">
+
+Hello, I am CrisisConnect AI
+
+</div>
+
+
+<div class="chat-bubble ai">
+
+I can help with emergency guidance.
+
+</div>
+
+
+</div>
+
+
+
+<form id="aiForm"
+class="inline-form">
+
+
+<input 
+id="aiInput"
+placeholder="Ask AI..."
+>
+
+
+<button class="btn btn-primary">
+
+Send
+
+</button>
+
+
+</form>
+
+
+</div>
+
+
+
+
+</section>
+
+
+
+
+</main>
+
+
+
+
+
+<script src="../assets/js/main.js"></script>
+
+
+<script type="module" src="../assets/js/dashboard.js"></script>
+
+<div id="chatbot"></div>
+
+<script type="module" src="../assets/js/chatbot.js"></script>
+
+</body>
+
+</html>

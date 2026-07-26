@@ -1,0 +1,253 @@
+/* =====================================
+   DISASTER MAP
+===================================== */
+
+
+.map-page{
+
+    padding:30px;
+
+}
+
+
+
+.map-container{
+
+    height:600px;
+
+    width:100%;
+
+    border-radius:30px;
+
+    overflow:hidden;
+
+    border:
+
+    1px solid rgba(255,255,255,0.15);
+
+    box-shadow:
+
+    0 25px 60px rgba(0,0,0,0.35);
+
+}
+
+
+
+
+
+.map-panel{
+
+    background:
+
+    rgba(255,255,255,0.08);
+
+    padding:25px;
+
+    border-radius:25px;
+
+    backdrop-filter:blur(20px);
+
+}
+
+
+
+
+
+.map-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+}
+
+
+
+.map-header h1{
+
+    font-size:32px;
+
+}
+
+
+
+
+
+.map-controls{
+
+    display:flex;
+
+    gap:15px;
+
+}
+
+
+
+.map-btn{
+
+    padding:12px 20px;
+
+    border-radius:25px;
+
+    border:none;
+
+    cursor:pointer;
+
+    background:
+
+    linear-gradient(
+        135deg,
+        #06b6d4,
+        #2563eb
+    );
+
+    color:white;
+
+}
+
+
+
+
+/* Emergency Cards */
+
+
+.emergency-list{
+
+    display:grid;
+
+    gap:15px;
+
+    margin-top:20px;
+
+}
+
+
+
+.emergency-card{
+
+    padding:20px;
+
+    border-radius:20px;
+
+    background:
+
+    rgba(255,255,255,0.07);
+
+    border:
+
+    1px solid rgba(255,255,255,0.1);
+
+}
+
+
+
+.emergency-card.critical{
+
+    border-left:
+
+    5px solid #ef4444;
+
+}
+
+
+
+.emergency-card.high{
+
+    border-left:
+
+    5px solid #f97316;
+
+}
+
+
+
+.emergency-card.medium{
+
+    border-left:
+
+    5px solid #eab308;
+
+}
+
+
+
+
+
+/* Map Markers */
+
+
+.marker{
+
+    width:20px;
+
+    height:20px;
+
+    border-radius:50%;
+
+}
+
+
+
+.marker-danger{
+
+    background:#ef4444;
+
+    box-shadow:
+
+    0 0 20px #ef4444;
+
+}
+
+
+
+.marker-volunteer{
+
+    background:#22c55e;
+
+    box-shadow:
+
+    0 0 20px #22c55e;
+
+}
+
+
+
+.marker-hospital{
+
+    background:#38bdf8;
+
+    box-shadow:
+
+    0 0 20px #38bdf8;
+
+}
+
+
+
+.marker-ngo{
+
+    background:#a855f7;
+
+    box-shadow:
+
+    0 0 20px #a855f7;
+
+}
+
+
+
+
+@media(max-width:900px){
+
+.map-container{
+
+height:400px;
+
+}
+
+
+}

@@ -1,0 +1,278 @@
+/* =================================
+   EMERGENCY FORM PAGE
+================================= */
+
+
+.form-card{
+
+    background:
+    rgba(255,255,255,.05);
+
+    border:
+
+    1px solid rgba(255,255,255,.08);
+
+    border-radius:25px;
+
+    padding:30px;
+
+}
+
+
+
+/* FORM */
+
+#requestForm{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+}
+
+
+
+#requestForm label{
+
+    color:white;
+
+    font-weight:500;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:8px;
+
+}
+
+
+
+
+#requestForm input,
+#requestForm select,
+#requestForm textarea{
+
+
+    background:#111d32;
+
+    border:
+
+    1px solid rgba(255,255,255,.1);
+
+
+    color:white;
+
+    padding:15px;
+
+    border-radius:15px;
+
+    outline:none;
+
+    transition:.3s;
+
+
+}
+
+
+
+
+#requestForm input:focus,
+#requestForm select:focus,
+#requestForm textarea:focus{
+
+
+    border-color:#3b82f6;
+
+    box-shadow:
+
+    0 0 15px rgba(59,130,246,.3);
+
+
+}
+
+
+
+
+
+/* GPS BUTTON */
+
+
+#gpsBtn{
+
+    margin-top:5px;
+
+    background:
+
+    linear-gradient(
+    135deg,
+    #06b6d4,
+    #2563eb
+    );
+
+}
+
+
+
+
+
+/* AI PANEL */
+
+
+.ai-item{
+
+
+    background:
+
+    rgba(255,255,255,.06);
+
+
+    border-radius:18px;
+
+
+    padding:20px;
+
+
+    margin-bottom:15px;
+
+
+    border:
+
+    1px solid rgba(255,255,255,.08);
+
+
+    transition:.3s;
+
+
+}
+
+
+
+.ai-item:hover{
+
+
+    transform:translateY(-5px);
+
+
+}
+
+
+
+.ai-item strong{
+
+
+    color:#60a5fa;
+
+    font-size:16px;
+
+
+}
+
+
+
+.ai-item p{
+
+
+    color:#e2e8f0;
+
+    margin-top:10px;
+
+    line-height:1.6;
+
+
+}
+
+
+
+
+
+/* SOS BUTTON */
+
+
+.btn-danger{
+
+
+    background:
+
+    linear-gradient(
+    135deg,
+    #ef4444,
+    #dc2626
+    );
+
+
+    color:white;
+
+    border:none;
+
+
+}
+
+
+
+.btn-danger:hover{
+
+
+    transform:translateY(-3px);
+
+    box-shadow:
+
+    0 10px 25px rgba(239,68,68,.4);
+
+
+}
+
+
+
+
+
+/* FILE UPLOAD */
+
+
+input[type="file"]{
+
+
+    padding:12px;
+
+
+    background:#1e293b;
+
+
+}
+
+
+
+
+
+/* STATUS */
+
+
+#statusMessage{
+
+
+    margin-top:15px;
+
+    font-weight:600;
+
+    text-align:center;
+
+
+}
+
+
+
+
+
+/* AI ADVICE */
+
+#aiAdvice{
+
+
+    max-height:200px;
+
+    overflow-y:auto;
+
+
+}

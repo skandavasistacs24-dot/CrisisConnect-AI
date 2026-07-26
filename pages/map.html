@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>CrisisConnect AI | Live Disaster Map</title>
+
+    <link rel="stylesheet"
+          href="../assets/css/style.css">
+
+    <!-- Leaflet CSS -->
+
+    <link rel="stylesheet"
+          href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+
+    <style>
+
+        #map{
+
+            width:100%;
+            height:650px;
+            border-radius:18px;
+
+        }
+
+        .filter-bar{
+
+            display:flex;
+            gap:15px;
+            flex-wrap:wrap;
+            margin:20px 0;
+
+        }
+
+        .filter-bar select{
+
+            padding:10px 15px;
+            border-radius:10px;
+            border:none;
+            outline:none;
+            font-size:15px;
+
+        }
+
+        .legend{
+
+            display:flex;
+            gap:20px;
+            flex-wrap:wrap;
+            margin-top:15px;
+
+        }
+
+        .legend span{
+
+            display:flex;
+            align-items:center;
+            gap:8px;
+
+        }
+
+        .dot{
+
+            width:15px;
+            height:15px;
+            border-radius:50%;
+
+        }
+
+        .red{
+
+            background:red;
+
+        }
+
+        .orange{
+
+            background:orange;
+
+        }
+
+        .green{
+
+            background:green;
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="background-orb orb-one"></div>
+<div class="background-orb orb-two"></div>
+
+<header class="topbar">
+
+    <a class="brand"
+       href="../index.html">
+
+        <span class="brand-mark">✦</span>
+
+        <span>CrisisConnect AI</span>
+
+    </a>
+
+    <nav class="nav-links">
+
+        <a href="dashboard.html">
+
+            Dashboard
+
+        </a>
+
+        <a href="request-help.html">
+
+            Request Help
+
+        </a>
+
+        <a href="volunteer.html">
+
+            Volunteer
+
+        </a>
+
+        <a href="ngo.html">
+
+            NGO
+
+        </a>
+
+        <a href="admin.html">
+
+            Admin
+
+        </a>
+
+    </nav>
+
+</header>
+
+<main class="dashboard-layout">
+
+<section class="dashboard-hero glass">
+
+    <div>
+
+        <p class="eyebrow">
+
+            Live Emergency Monitoring
+
+        </p>
+
+        <h1>
+
+            Disaster Map
+
+        </h1>
+
+        <p>
+
+            View every reported emergency in real time.
+            Click a marker to view complete incident details.
+
+        </p>
+
+    </div>
+
+</section>
+
+<section class="glass panel">
+
+    <div class="filter-bar">
+
+        <select id="categoryFilter">
+
+            <option value="All">All Categories</option>
+
+            <option value="Fire">Fire</option>
+
+            <option value="Flood">Flood</option>
+
+            <option value="Medical">Medical</option>
+
+            <option value="Accident">Accident</option>
+
+            <option value="Earthquake">Earthquake</option>
+
+        </select>
+
+        <select id="priorityFilter">
+
+            <option value="All">All Priorities</option>
+
+            <option value="High">High</option>
+
+            <option value="Medium">Medium</option>
+
+            <option value="Low">Low</option>
+
+        </select>
+
+    </div>
+
+    <div class="legend">
+
+        <span>
+
+            <div class="dot red"></div>
+
+            High Priority
+
+        </span>
+
+        <span>
+
+            <div class="dot orange"></div>
+
+            Medium Priority
+
+        </span>
+
+        <span>
+
+            <div class="dot green"></div>
+
+            Low Priority
+
+        </span>
+
+    </div>
+
+</section>
+
+<section class="panel glass">
+
+    <div id="map"></div>
+
+</section>
+<section
+    class="panel glass"
+    style="margin-top:25px;"
+>
+
+    <div class="panel-header">
+
+        <h3>
+
+            Map Instructions
+
+        </h3>
+
+    </div>
+
+    <ul class="list-stack">
+
+        <li>📍 Every emergency request is shown as a marker.</li>
+
+        <li>🔴 Red = High Priority</li>
+
+        <li>🟠 Orange = Medium Priority</li>
+
+        <li>🟢 Green = Low Priority</li>
+
+        <li>🖱 Click a marker to view incident details.</li>
+
+        <li>🔄 The map updates automatically when new requests are added.</li>
+
+    </ul>
+
+</section>
+
+<footer
+    style="
+        text-align:center;
+        margin:40px 0 20px;
+        color:#9ca3af;
+    "
+>
+
+    © 2026 CrisisConnect AI • Live Disaster Map
+
+</footer>
+
+</main>
+
+<!-- Leaflet JavaScript -->
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<script
+    type="module"
+    src="../assets/js/map-enhanced.js"
+></script>
+
+</body>
+
+</html>

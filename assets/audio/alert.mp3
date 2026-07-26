@@ -1,0 +1,3 @@
+const alertSound = new Audio("../assets/audio/alert.mp3");
+
+alertSound.play();

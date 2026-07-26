@@ -1,0 +1,30 @@
+/* ==========================
+   Main Layout
+========================== */
+
+.main-content{
+    margin-left:270px;
+    margin-top:80px;
+    padding:30px;
+    min-height:calc(100vh - 80px);
+}
+
+.grid-4{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+    margin-bottom:25px;
+}
+
+.grid-2{
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:20px;
+    margin-bottom:20px;
+}
+
+.grid-2-equal{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}

@@ -1,0 +1,42 @@
+#map{
+
+    height:600px;
+
+    width:100%;
+
+    border-radius:25px;
+
+    overflow:hidden;
+
+}
+
+
+.leaflet-container{
+
+    border-radius:25px;
+
+}
+
+
+
+.map-info-card{
+
+    background:#1e293b;
+
+    padding:20px;
+
+    border-radius:20px;
+
+}
+
+
+
+.route-status{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+}

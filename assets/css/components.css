@@ -1,0 +1,93 @@
+/* Buttons */
+
+.btn{
+
+    border:none;
+
+    border-radius:15px;
+
+    padding:14px 28px;
+
+    transition:.3s;
+
+    font-weight:600;
+
+}
+
+.btn-primary{
+
+    background:var(--primary);
+
+    color:white;
+
+}
+
+.btn-primary:hover{
+
+    background:#2563EB;
+
+    transform:translateY(-3px);
+
+}
+
+.btn-danger{
+
+    background:var(--danger);
+
+    color:white;
+
+}
+
+.btn-danger:hover{
+
+    transform:translateY(-3px);
+
+}
+
+/* Cards */
+
+.card{
+
+    background:rgba(255,255,255,.05);
+
+    backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:20px;
+
+    padding:25px;
+
+    box-shadow:var(--shadow);
+
+}
+
+/* Titles */
+
+.title{
+
+    font-size:34px;
+
+    font-weight:700;
+
+}
+
+.subtitle{
+
+    color:var(--text2);
+
+    margin-top:10px;
+
+    line-height:1.7;
+
+}
+
+/* Grid */
+
+.grid{
+
+    display:grid;
+
+    gap:25px;
+
+}

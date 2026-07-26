@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>CrisisConnect AI | Navigation</title>
+
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+
+    <link
+        rel="stylesheet"
+        href="../assets/css/style.css">
+
+    <style>
+
+        body{
+
+            margin:0;
+            font-family:Arial,sans-serif;
+            background:#eef4fa;
+
+        }
+
+        header{
+
+            background:#0d6efd;
+            color:white;
+            padding:18px;
+            text-align:center;
+            font-size:24px;
+            font-weight:bold;
+
+        }
+
+        #map{
+
+            height:70vh;
+            width:100%;
+
+        }
+
+        .info{
+
+            padding:20px;
+            background:white;
+
+        }
+
+        .card{
+
+            display:flex;
+            justify-content:space-between;
+            margin-bottom:15px;
+            font-size:18px;
+
+        }
+
+        button{
+
+            width:100%;
+            padding:15px;
+            background:#0d6efd;
+            color:white;
+            border:none;
+            border-radius:8px;
+            cursor:pointer;
+            font-size:18px;
+
+        }
+
+        button:hover{
+
+            background:#084dbd;
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<header>
+
+    🚑 Live Navigation
+
+</header>
+
+<div id="map"></div>
+
+<div class="info">
+
+    <div class="card">
+
+        <span>🛣 Road Distance</span>
+
+        <strong id="roadDistance">
+
+            Loading...
+
+        </strong>
+
+    </div>
+
+    <div class="card">
+
+        <span>⏱ ETA</span>
+
+        <strong id="eta">
+
+            Loading...
+
+        </strong>
+
+    </div>
+
+    <button id="googleBtn">
+
+        Open in Google Maps
+
+    </button>
+
+</div>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+<script type="module"
+src="../assets/js/navigation.js"></script>
+
+</body>
+
+</html>

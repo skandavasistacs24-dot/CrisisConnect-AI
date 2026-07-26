@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | CrisisConnect AI</title>
+
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body>
+
+    <div class="background-orb orb-one"></div>
+    <div class="background-orb orb-two"></div>
+
+    <header class="topbar">
+
+        <a class="brand" href="../index.html">
+            <span class="brand-mark">✦</span>
+            <span>CrisisConnect AI</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="../index.html">Home</a>
+            <a href="login.html">Login</a>
+        </nav>
+
+        <button class="menu-toggle" aria-label="Toggle navigation">
+            ☰
+        </button>
+
+    </header>
+
+    <main class="auth-page">
+
+        <section class="auth-card glass">
+
+            <p class="eyebrow">Join the network</p>
+
+            <h1>Create your account</h1>
+
+            <form class="auth-form" id="registerForm">
+
+                <label>
+                    Full Name
+                    <input
+                        type="text"
+                        id="fullName"
+                        placeholder="Enter your full name"
+                        required
+                    >
+                </label>
+
+                <label>
+                    Role
+                    <select id="role" required>
+                        <option value="citizen">Citizen</option>
+                        <option value="volunteer">Volunteer</option>
+                        <option value="ngo">NGO</option>
+                        <option value="admin">Administrator</option>
+                    </select>
+                </label>
+
+                <label>
+                    Email
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email"
+                        required
+                    >
+                </label>
+
+                <label>
+                    Password
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Enter password"
+                        minlength="6"
+                        required
+                    >
+                </label>
+
+                <button
+                    class="button button-primary"
+                    type="submit"
+                >
+                    Create Account
+                </button>
+
+            </form>
+
+            <p class="auth-link">
+                Already have an account?
+                <a href="login.html">Login</a>
+            </p>
+
+        </section>
+
+    </main>
+
+    <script src="../assets/js/main.js"></script>
+
+    <script type="module" src="../assets/js/register.js"></script>
+
+</body>
+</html>

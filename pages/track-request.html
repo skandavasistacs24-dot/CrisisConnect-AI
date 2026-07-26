@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Track Request | CrisisConnect AI</title>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <link rel="stylesheet" href="../assets/css/track-request.css" />
+</head>
+<body>
+  <div class="background-orb orb-one"></div>
+  <div class="background-orb orb-two"></div>
+
+  <header class="topbar">
+    <a class="brand" href="../index.html">
+      <span class="brand-mark">✦</span>
+      <span>CrisisConnect AI</span>
+    </a>
+    <nav class="nav-links">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="request-help.html">Request Help</a>
+    </nav>
+  </header>
+
+  <main class="track-page">
+    <section class="glass track-card">
+      <p class="eyebrow">Live request tracking</p>
+      <h1>Track your emergency assistance</h1>
+      <label>
+        Request ID
+        <input id="requestIdInput" type="text" placeholder="Enter request document ID" />
+      </label>
+      <button id="trackButton" class="button button-primary">Load Tracking</button>
+
+      <div id="trackingStatus" class="tracking-status"></div>
+      <div id="timeline" class="timeline"></div>
+      <div id="trackingDetails" class="tracking-details"></div>
+    </section>
+  </main>
+
+  <script type="module" src="../assets/js/track-request.js"></script>
+</body>
+</html>

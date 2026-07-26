@@ -1,0 +1,284 @@
+/* =========================
+ DASHBOARD
+========================= */
+
+
+.main-content{
+
+    margin-left:270px;
+
+    padding:110px 35px 40px;
+
+}
+
+
+
+.dashboard-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:35px;
+
+}
+
+
+
+.dashboard-header h1{
+
+    font-size:38px;
+
+}
+
+
+
+.dashboard-header p{
+
+    color:#94a3b8;
+
+}
+
+
+
+
+.grid-4{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(4,1fr);
+
+    gap:20px;
+
+    margin-bottom:25px;
+
+}
+
+
+
+.stat-card{
+
+    background:
+    rgba(255,255,255,.05);
+
+    border:
+
+    1px solid rgba(255,255,255,.08);
+
+    border-radius:22px;
+
+    padding:25px;
+
+    transition:.3s;
+
+}
+
+
+.stat-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+
+
+.stat-card h2{
+
+    font-size:35px;
+
+    margin:15px 0;
+
+}
+
+
+
+.stat-card p{
+
+    color:#94a3b8;
+
+}
+
+
+
+.stat-icon{
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:18px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:25px;
+
+}
+
+
+
+.red{
+
+background:#ef4444;
+
+}
+
+
+.blue{
+
+background:#2563eb;
+
+}
+
+
+.green{
+
+background:#22c55e;
+
+}
+
+
+.orange{
+
+background:#f59e0b;
+
+}
+
+
+
+
+.grid-2{
+
+    display:grid;
+
+    grid-template-columns:
+    2fr 1fr;
+
+    gap:25px;
+
+    margin-bottom:25px;
+
+}
+
+
+
+
+.panel{
+
+    background:
+
+    rgba(255,255,255,.05);
+
+    border:
+
+    1px solid rgba(255,255,255,.08);
+
+    border-radius:22px;
+
+    padding:25px;
+
+}
+
+
+
+.panel h2{
+
+    margin-bottom:20px;
+
+}
+
+
+
+
+.map-surface{
+
+    height:350px;
+
+    border-radius:20px;
+
+    background:
+
+    linear-gradient(
+    180deg,
+    #123456,
+    #081220
+    );
+
+    position:relative;
+
+}
+
+
+
+
+.alert-item{
+
+    padding:15px;
+
+    border-radius:15px;
+
+    background:#1e293b;
+
+    margin-bottom:15px;
+
+}
+
+
+
+.timeline{
+
+    list-style:none;
+
+    padding:0;
+
+}
+
+
+
+.timeline li{
+
+    padding:15px;
+
+    margin-bottom:10px;
+
+    background:#1e293b;
+
+    border-radius:15px;
+
+}
+
+
+
+.chatbox{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+
+.chat-bubble{
+
+    padding:15px;
+
+    border-radius:15px;
+
+    background:#1e293b;
+
+}
+
+
+.chat-bubble.ai{
+
+    border-left:4px solid #2563eb;
+
+}

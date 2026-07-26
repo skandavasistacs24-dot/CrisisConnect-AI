@@ -1,0 +1,970 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Volunteer Dashboard | CrisisConnect AI</title>
+
+<link
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+rel="stylesheet">
+
+<link
+rel="stylesheet"
+href="../assets/css/style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+<body>
+
+<!-- ================= SIDEBAR ================= -->
+
+<aside class="sidebar">
+
+    <div>
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                <i class="fa-solid fa-shield-heart"></i>
+            </div>
+
+            <div>
+                <h2>CrisisConnect AI</h2>
+                <p>Volunteer Portal</p>
+            </div>
+
+        </div>
+
+        <nav class="menu">
+
+            <a href="dashboard.html">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </a>
+
+            <a class="active">
+                <i class="fa-solid fa-user-shield"></i>
+                My Missions
+            </a>
+
+            <a href="live-map.html">
+                <i class="fa-solid fa-map-location-dot"></i>
+                Live Map
+            </a>
+
+            <a href="#historySection">
+                <i class="fa-solid fa-clock-rotate-left"></i>
+                History
+            </a>
+
+            <a href="#performanceSection">
+                <i class="fa-solid fa-chart-line"></i>
+                Performance
+            </a>
+
+        </nav>
+
+    </div>
+
+    <div class="user-card">
+
+        <div class="avatar" id="avatarLetter">
+            V
+        </div>
+
+        <div>
+
+            <strong id="loggedUserName">
+                Loading...
+            </strong>
+
+            <p id="loggedUserRole">
+                Volunteer
+            </p>
+
+        </div>
+
+    </div>
+
+</aside>
+
+<!-- ================= TOP BAR ================= -->
+
+<header class="topbar">
+
+    <h2>
+        🚒 Volunteer Command Center
+    </h2>
+
+    <div class="nav-right">
+
+        <div class="nav-icon" id="notificationBell" style="position:relative;cursor:pointer;">
+            <i class="fa-solid fa-bell"></i>
+            <span id="notificationBadge" class="badge" style="position:absolute;top:-6px;right:-6px;font-size:11px;">0</span>
+        </div>
+
+        <div id="notificationTray" class="panel glass" style="display:none;position:absolute;right:24px;top:70px;z-index:20;min-width:280px;max-width:320px;padding:14px;"></div>
+
+        <div class="nav-icon">
+            <i class="fa-solid fa-user"></i>
+        </div>
+
+        <button
+            id="logoutBtn"
+            class="btn btn-danger">
+
+            Logout
+
+        </button>
+
+    </div>
+
+</header>
+
+<!-- ================= MAIN ================= -->
+
+<main class="main-content">
+
+<section class="dashboard-header">
+
+    <div>
+
+        <p class="eyebrow">
+
+            AI Powered Emergency Response
+
+        </p>
+
+        <h1>
+
+            Welcome,
+
+            <span id="volunteerName">
+
+                Volunteer
+
+            </span>
+
+        </h1>
+
+        <p>
+
+            View nearby emergencies, accept rescue missions,
+            navigate using Google Maps and complete operations
+            in real time.
+
+        </p>
+
+    </div>
+
+    <button
+        class="btn btn-primary"
+        id="availabilityStatus">
+
+        🟢 Available
+
+    </button>
+
+</section>
+
+<!-- ================= DASHBOARD STATS START BELOW ================= -->
+ <!-- ================= DASHBOARD STATS ================= -->
+
+<section class="grid-4">
+
+    <div class="stat-card">
+
+        <div class="stat-icon blue">
+            <i class="fa-solid fa-handshake-angle"></i>
+        </div>
+
+        <h2 id="acceptedCount">0</h2>
+
+        <p>Accepted Missions</p>
+
+    </div>
+
+    <div class="stat-card">
+
+        <div class="stat-icon green">
+            <i class="fa-solid fa-circle-check"></i>
+        </div>
+
+        <h2 id="completedCount">0</h2>
+
+        <p>Completed Rescues</p>
+
+    </div>
+
+    <div class="stat-card">
+
+        <div class="stat-icon orange">
+            <i class="fa-solid fa-location-dot"></i>
+        </div>
+
+        <h2 id="nearbyCount">0</h2>
+
+        <p>Nearby Emergencies</p>
+
+    </div>
+
+    <div class="stat-card">
+
+        <div class="stat-icon red">
+            <i class="fa-solid fa-satellite-dish"></i>
+        </div>
+
+        <h2 id="gpsStatus">
+
+            Active
+
+        </h2>
+
+        <p>GPS Tracking</p>
+
+    </div>
+
+</section>
+
+<!-- ================= QUICK ACTIONS ================= -->
+
+<section class="grid-4">
+
+    <div class="stat-card">
+
+        <div class="stat-icon blue">
+            <i class="fa-solid fa-rotate"></i>
+        </div>
+
+        <h3 style="margin-top:15px;">Refresh</h3>
+
+        <button
+            class="btn btn-primary"
+            id="refreshBtn">
+
+            Refresh Requests
+
+        </button>
+
+    </div>
+
+    <div class="stat-card">
+
+        <div class="stat-icon green">
+            <i class="fa-solid fa-user-check"></i>
+        </div>
+
+        <h3 style="margin-top:15px;">Availability</h3>
+
+        <button
+            class="btn btn-primary"
+            id="toggleAvailability">
+
+            Go Available
+
+        </button>
+
+    </div>
+
+    <div class="stat-card">
+
+        <div class="stat-icon orange">
+            <i class="fa-solid fa-map-location-dot"></i>
+        </div>
+
+        <h3 style="margin-top:15px;">Navigation</h3>
+
+        <button
+            class="btn btn-primary"
+            onclick="location.href='live-map.html'">
+
+            Open Live Map
+
+        </button>
+
+    </div>
+
+    <div class="stat-card">
+
+        <div class="stat-icon red">
+            <i class="fa-solid fa-phone-volume"></i>
+        </div>
+
+        <h3 style="margin-top:15px;">Emergency</h3>
+
+        <button
+            class="btn btn-danger"
+            id="sosBtn">
+
+            SOS Support
+
+        </button>
+
+    </div>
+
+</section>
+<!-- ================= NEARBY EMERGENCIES ================= -->
+
+<section class="grid-2">
+
+    <!-- Emergency Requests -->
+
+    <div class="panel">
+
+        <h2>
+            🚨 Nearby Emergency Requests
+        </h2>
+
+        <p style="color:#94a3b8;margin-bottom:20px;">
+            Live emergency requests near your current GPS location.
+        </p>
+
+        <!-- volunteer.js automatically loads requests here -->
+
+        <div
+            id="nearbyEmergencies"
+            class="mission-container">
+
+            <div class="alert-item">
+
+                <h3>Loading Nearby Emergencies...</h3>
+
+                <p>Please wait while GPS is being detected.</p>
+
+            </div>
+
+        </div>
+
+        <br>
+
+        <h2>
+            📋 Pending Requests
+        </h2>
+
+        <p style="color:#94a3b8;margin-bottom:20px;">
+            Accept a request to begin the rescue mission.
+        </p>
+
+        <!-- volunteer.js automatically fills this -->
+
+        <div
+            id="pendingRequests"
+            class="mission-container">
+
+            <div class="alert-item">
+
+                <h3>Loading Requests...</h3>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Navigation -->
+
+    <div class="panel">
+
+        <h2>
+            📍 Live Navigation
+        </h2>
+
+        <div class="map-surface">
+
+            <div class="map-marker marker-request"></div>
+
+        </div>
+
+        <br>
+
+        <div class="ai-item">
+
+            <strong>
+
+                Current GPS
+
+            </strong>
+
+            <p id="gpsInformation">
+
+                Detecting your location...
+
+            </p>
+
+        </div>
+
+        <div class="ai-item">
+
+            <strong>
+
+                Next Mission
+
+            </strong>
+
+            <p id="nextMission">
+
+                No mission assigned
+
+            </p>
+
+        </div>
+
+        <div class="ai-item">
+
+            <strong>
+
+                Estimated Arrival
+
+            </strong>
+
+            <p id="eta">
+
+                --
+
+            </p>
+
+        </div>
+
+        <button
+            class="btn btn-primary"
+            style="width:100%;margin-top:20px;"
+            id="openMapsBtn">
+
+            Open Google Maps
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ================= LIVE STATUS ================= -->
+
+<section
+class="grid-4">
+
+    <div class="stat-card">
+
+        <div class="stat-icon blue">
+
+            <i class="fa-solid fa-location-crosshairs"></i>
+
+        </div>
+
+        <h2 id="currentSpeed">
+
+            --
+
+        </h2>
+
+        <p>
+
+            Speed (km/h)
+
+        </p>
+
+    </div>
+
+    <div class="stat-card">
+
+        <div class="stat-icon green">
+
+            <i class="fa-solid fa-road"></i>
+
+        </div>
+
+        <h2 id="distanceRemaining">
+
+            --
+
+        </h2>
+
+        <p>
+
+            Distance Left
+
+        </p>
+
+    </div>
+
+    <div class="stat-card">
+
+        <div class="stat-icon orange">
+
+            <i class="fa-solid fa-stopwatch"></i>
+
+        </div>
+
+        <h2 id="estimatedTime">
+
+            --
+
+        </h2>
+
+        <p>
+
+            ETA
+
+        </p>
+
+    </div>
+
+    <div class="stat-card">
+
+        <div class="stat-icon red">
+
+            <i class="fa-solid fa-triangle-exclamation"></i>
+
+        </div>
+
+        <h2 id="priorityLevel">
+
+            High
+
+        </h2>
+
+        <p>
+
+            Highest Priority
+
+        </p>
+
+    </div>
+
+</section>
+<!-- ================= MY ASSIGNED MISSIONS ================= -->
+
+<section class="grid-2">
+
+    <!-- My Missions -->
+
+    <div class="panel">
+
+        <h2>
+            🚑 My Assigned Missions
+        </h2>
+
+        <p style="color:#94a3b8;margin-bottom:20px;">
+
+            These missions are assigned only to you.
+
+        </p>
+
+        <!-- volunteer.js automatically loads this -->
+
+        <div
+            id="myRequests"
+            class="mission-container">
+
+            <div class="alert-item">
+
+                <h3>
+                    No Active Missions
+                </h3>
+
+                <p>
+
+                    Accept a nearby emergency request to begin.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- AI Assistant -->
+
+    <div class="panel">
+
+        <h2>
+
+            🤖 AI Rescue Assistant
+
+        </h2>
+
+        <p style="color:#94a3b8;margin-bottom:15px;">
+            Get AI-generated guidance on your current highest-priority mission.
+        </p>
+
+        <button
+            class="btn btn-primary"
+            id="getAiAdviceBtn">
+
+            Get AI Recommendation
+
+        </button>
+
+        <div id="aiRecommendations" style="margin-top:16px;"></div>
+
+    </div>
+
+</section>
+
+<!-- ================= PERFORMANCE ================= -->
+
+<section
+id="performanceSection"
+class="grid-4">
+
+    <div class="stat-card">
+
+        <div class="stat-icon blue">
+
+            <i class="fa-solid fa-award"></i>
+
+        </div>
+
+        <h2 id="totalRescues">
+
+            0
+
+        </h2>
+
+        <p>
+
+            Total Rescues
+
+        </p>
+
+    </div>
+
+    <div class="stat-card">
+
+        <div class="stat-icon green">
+
+            <i class="fa-solid fa-users"></i>
+
+        </div>
+
+        <h2 id="citizensHelped">
+
+            0
+
+        </h2>
+
+        <p>
+
+            Citizens Helped
+
+        </p>
+
+    </div>
+
+    <div class="stat-card">
+
+        <div class="stat-icon orange">
+
+            <i class="fa-solid fa-clock"></i>
+
+        </div>
+
+        <h2 id="hoursWorked">
+
+            0
+
+        </h2>
+
+        <p>
+
+            Rescue Hours
+
+        </p>
+
+    </div>
+
+    <div class="stat-card">
+
+        <div class="stat-icon red">
+
+            <i class="fa-solid fa-star"></i>
+
+        </div>
+
+        <h2 class="rating">
+
+            ★★★★★
+
+        </h2>
+
+        <p>
+
+            Volunteer Rating
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ================= PERFORMANCE GRAPH ================= -->
+
+<section class="panel" style="margin-top:25px;">
+
+    <h2>
+        📊 Performance Analysis
+    </h2>
+
+    <p style="color:#94a3b8;margin-bottom:20px;">
+        A breakdown of your rescue missions by status.
+    </p>
+
+    <canvas id="performanceChart" height="110"></canvas>
+
+</section>
+
+<!-- ================= HISTORY ================= -->
+
+<section
+id="historySection"
+class="panel">
+
+    <h2>
+
+        📜 Mission History
+
+    </h2>
+
+    <div id="historyList" class="timeline"></div>
+
+</section>
+
+<!-- ================= EMERGENCY CONTACTS ================= -->
+
+<section
+style="margin-top:25px;"
+class="grid-4">
+
+    <div class="stat-card">
+
+        <div class="stat-icon red">
+
+            <i class="fa-solid fa-truck-medical"></i>
+
+        </div>
+
+        <h3 style="margin-top:15px;">
+
+            Ambulance
+
+        </h3>
+
+        <p>
+
+            108
+
+        </p>
+
+    </div>
+
+    <div class="stat-card">
+
+        <div class="stat-icon blue">
+
+            <i class="fa-solid fa-building-shield"></i>
+
+        </div>
+
+        <h3 style="margin-top:15px;">
+
+            Police
+
+        </h3>
+
+        <p>
+
+            100
+
+        </p>
+
+    </div>
+
+    <div class="stat-card">
+
+        <div class="stat-icon orange">
+
+            <i class="fa-solid fa-fire"></i>
+
+        </div>
+
+        <h3 style="margin-top:15px;">
+
+            Fire
+
+        </h3>
+
+        <p>
+
+            101
+
+        </p>
+
+    </div>
+
+    <div class="stat-card">
+
+        <div class="stat-icon green">
+
+            <i class="fa-solid fa-hospital"></i>
+
+        </div>
+
+        <h3 style="margin-top:15px;">
+
+            Nearby Hospital
+
+        </h3>
+
+        <p>
+
+            AI will locate the nearest hospital.
+
+        </p>
+
+    </div>
+
+</section>
+<!-- ================= FOOTER ================= -->
+
+<footer
+style="
+margin-top:40px;
+padding:25px;
+text-align:center;
+color:#94a3b8;
+font-size:14px;">
+
+    <p>
+        CrisisConnect AI Volunteer Dashboard
+    </p>
+
+    <p style="margin-top:8px;">
+        AI Powered Disaster Response System © 2026
+    </p>
+
+</footer>
+
+</main>
+
+<!-- ================= CHATBOT ================= -->
+
+<div id="chatbot"></div>
+
+<!-- ================= JAVASCRIPT ================= -->
+
+<script type="module" src="../assets/js/chatbot.js"></script>
+
+<script type="module" src="../assets/js/volunteer.js"></script>
+
+<!-- ================= DASHBOARD HELPERS ================= -->
+
+<script>
+
+const refreshBtn=document.getElementById("refreshBtn");
+
+if(refreshBtn){
+
+refreshBtn.onclick=()=>{
+
+location.reload();
+
+};
+
+}
+
+const toggleBtn=document.getElementById("toggleAvailability");
+
+const statusBtn=document.getElementById("availabilityStatus");
+
+if(toggleBtn && statusBtn){
+
+let available=true;
+
+toggleBtn.onclick=()=>{
+
+available=!available;
+
+if(available){
+
+statusBtn.innerHTML="🟢 Available";
+
+statusBtn.classList.remove("btn-danger");
+
+statusBtn.classList.add("btn-primary");
+
+toggleBtn.innerHTML="Go Busy";
+
+}
+
+else{
+
+statusBtn.innerHTML="🔴 Busy";
+
+statusBtn.classList.remove("btn-primary");
+
+statusBtn.classList.add("btn-danger");
+
+toggleBtn.innerHTML="Go Available";
+
+}
+
+};
+
+}
+
+if(navigator.geolocation){
+
+navigator.geolocation.getCurrentPosition((position)=>{
+
+const gps=document.getElementById("gpsInformation");
+
+if(gps){
+
+gps.innerHTML=
+
+position.coords.latitude.toFixed(5)+
+
+", "+
+
+position.coords.longitude.toFixed(5);
+
+}
+
+const gpsStatus=document.getElementById("gpsStatus");
+
+if(gpsStatus){
+
+gpsStatus.innerHTML="Active";
+
+}
+
+});
+
+}
+
+setInterval(()=>{
+
+const nearby=document.querySelectorAll("#nearbyEmergencies .panel").length;
+
+const count=document.getElementById("nearbyCount");
+
+if(count){
+
+count.innerHTML=nearby;
+
+}
+
+},2000);
+
+</script>
+
+</body>
+
+</html>

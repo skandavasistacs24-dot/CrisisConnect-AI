@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>
+Live Emergency Map | CrisisConnect AI
+</title>
+
+
+<link rel="stylesheet" href="../assets/css/style.css">
+
+
+<link 
+rel="stylesheet"
+href="https://unpkg.com/leaflet/dist/leaflet.css"
+/>
+
+
+<link
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+rel="stylesheet">
+
+
+</head>
+
+
+<body>
+
+
+<!-- SIDEBAR -->
+
+<aside class="sidebar">
+
+
+<div>
+
+
+<div class="logo">
+
+<div class="logo-icon">
+
+<i class="fa-solid fa-shield-heart"></i>
+
+</div>
+
+
+<div>
+
+<h2>
+CrisisConnect
+</h2>
+
+<p>
+Live Response Map
+</p>
+
+</div>
+
+</div>
+
+
+
+
+
+<nav class="menu">
+
+
+<a href="dashboard.html">
+
+<i class="fa-solid fa-house"></i>
+
+Dashboard
+
+</a>
+
+
+<a class="active">
+
+<i class="fa-solid fa-map"></i>
+
+Live Map
+
+</a>
+
+
+<a href="request-help.html">
+
+<i class="fa-solid fa-triangle-exclamation"></i>
+
+Emergency
+
+</a>
+
+
+<a href="track-request.html">
+
+<i class="fa-solid fa-route"></i>
+
+Tracking
+
+</a>
+
+
+</nav>
+
+
+
+</div>
+
+
+</aside>
+
+
+
+
+
+
+
+<!-- NAVBAR -->
+
+
+<header class="topbar">
+
+
+<h2>
+
+🌍 Live Emergency Monitoring
+
+</h2>
+
+
+
+<div class="nav-right">
+
+
+<div class="nav-icon">
+
+<i class="fa-solid fa-bell"></i>
+
+</div>
+
+
+<div class="nav-icon">
+
+<i class="fa-solid fa-user"></i>
+
+</div>
+
+
+</div>
+
+
+</header>
+
+
+
+
+
+
+
+
+
+<main class="main-content">
+
+
+
+<section class="dashboard-header">
+
+
+<div>
+
+
+<p class="eyebrow">
+
+REAL TIME RESPONSE
+
+</p>
+
+
+<h1>
+
+Emergency Map
+
+</h1>
+
+
+<p>
+
+Track citizens, volunteers and rescue teams.
+
+</p>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<section class="grid-2">
+
+
+
+<div class="panel">
+
+
+<h2>
+
+📍 Live Location Map
+
+</h2>
+
+
+<div id="map"></div>
+
+
+</div>
+
+
+
+
+
+
+<div class="panel">
+
+
+<h2>
+
+🚨 Active Emergency
+
+</h2>
+
+
+
+<div class="ai-item">
+
+
+<strong>
+
+Status
+
+</strong>
+
+
+<p id="status">
+
+Searching...
+
+</p>
+
+
+</div>
+
+
+
+
+
+<div class="ai-item">
+
+
+<strong>
+
+Distance
+
+</strong>
+
+
+<p id="roadDistance">
+
+--
+
+</p>
+
+
+</div>
+
+
+
+
+
+<div class="ai-item">
+
+
+<strong>
+
+ETA
+
+</strong>
+
+
+<p id="eta">
+
+--
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+<button class="btn btn-primary" id="googleBtn">
+
+Open Google Maps
+
+</button>
+
+
+
+</div>
+
+
+
+
+</section>
+
+
+
+
+
+
+</main>
+
+
+
+
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+
+<script type="module" src="../assets/js/map.js"></script>
+
+<div id="chatbot"></div>
+
+<script type="module" src="../assets/js/chatbot.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,44 @@
+.track-page {
+  min-height: calc(100vh - 120px);
+  display: grid;
+  place-items: center;
+  padding: 2rem;
+}
+
+.track-card {
+  width: min(760px, 100%);
+  padding: 2rem;
+}
+
+.timeline {
+  display: grid;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.timeline-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.85rem 1rem;
+  border-radius: 14px;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.timeline-item.completed {
+  border-color: rgba(49,208,170,0.35);
+  background: rgba(49,208,170,0.12);
+}
+
+.tracking-status {
+  margin-top: 1rem;
+  font-weight: 600;
+}
+
+.tracking-details {
+  margin-top: 1rem;
+  color: var(--muted);
+  line-height: 1.6;
+}

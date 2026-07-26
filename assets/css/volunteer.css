@@ -1,0 +1,218 @@
+.volunteer-status{
+
+display:flex;
+
+align-items:center;
+
+gap:10px;
+
+}
+
+
+
+.mission-card{
+
+background:#1e293b;
+
+padding:20px;
+
+border-radius:18px;
+
+margin-bottom:15px;
+
+}
+
+
+
+.mission-card button{
+
+margin-top:15px;
+
+}
+
+
+
+.rating{
+
+color:#fbbf24;
+
+font-size:22px;
+
+}
+
+
+
+.available{
+
+background:#22c55e;
+
+}
+
+
+
+.busy{
+
+background:#ef4444;
+
+}/* ==========================================
+   VOLUNTEER DASHBOARD ENHANCEMENT
+========================================== */
+
+.mission-container{
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+
+.ai-item{
+    background:#1e293b;
+    padding:16px;
+    border-radius:16px;
+    margin-bottom:15px;
+    border-left:4px solid #2563eb;
+}
+
+.ai-item strong{
+    display:block;
+    margin-bottom:8px;
+    color:#ffffff;
+}
+
+.ai-item p{
+    color:#cbd5e1;
+    line-height:1.6;
+}
+
+.badge{
+    padding:6px 14px;
+    border-radius:20px;
+    background:#2563eb;
+    color:#fff;
+    font-size:13px;
+    font-weight:600;
+}
+
+.timeline-item{
+    display:flex;
+    gap:15px;
+    align-items:flex-start;
+    background:#1e293b;
+    border-radius:15px;
+    padding:16px;
+    margin-bottom:15px;
+}
+
+.timeline-icon{
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    background:#2563eb;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:20px;
+    flex-shrink:0;
+}
+
+.timeline-item strong{
+    display:block;
+    margin-bottom:5px;
+}
+
+.timeline-item p{
+    color:#94a3b8;
+    font-size:14px;
+}
+
+.mission-card{
+    background:#1e293b;
+    padding:20px;
+    border-radius:18px;
+    border:1px solid rgba(255,255,255,.08);
+}
+
+.mission-card h2{
+    margin-bottom:10px;
+}
+
+.mission-card p{
+    color:#cbd5e1;
+    margin:6px 0;
+}
+
+.mission-card button{
+    margin-top:15px;
+}
+
+.panel .btn{
+    margin-top:15px;
+}
+
+.user-card strong{
+    font-size:16px;
+}
+
+.user-card p{
+    color:#94a3b8;
+}
+
+.map-marker{
+    position:absolute;
+    width:20px;
+    height:20px;
+    border-radius:50%;
+}
+
+.marker-request{
+    top:45%;
+    left:48%;
+    background:#ef4444;
+    box-shadow:0 0 18px #ef4444;
+    animation:pulseMarker 1.8s infinite;
+}
+
+@keyframes pulseMarker{
+
+    0%{
+        transform:scale(1);
+        opacity:1;
+    }
+
+    50%{
+        transform:scale(1.35);
+        opacity:.6;
+    }
+
+    100%{
+        transform:scale(1);
+        opacity:1;
+    }
+
+}
+
+.stat-card h2{
+    word-break:break-word;
+}
+
+@media(max-width:900px){
+
+    .dashboard-header{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:20px;
+    }
+
+    .timeline-item{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .timeline-icon{
+        margin-bottom:10px;
+    }
+
+    .map-surface{
+        height:250px;
+    }
+
+}

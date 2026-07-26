@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>
+NGO Dashboard | CrisisConnect AI
+</title>
+
+
+<link rel="stylesheet" href="../assets/css/style.css">
+
+
+<link
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+rel="stylesheet">
+
+
+</head>
+
+
+<body>
+
+<!-- ================= SIDEBAR ================= -->
+
+<aside class="sidebar">
+
+<div>
+
+<div class="logo">
+
+<div class="logo-icon">
+<i class="fa-solid fa-hand-holding-heart"></i>
+</div>
+
+<div>
+
+<h2>CrisisConnect AI</h2>
+
+<p>NGO Portal</p>
+
+</div>
+
+</div>
+
+<nav class="menu">
+
+<a href="dashboard.html">
+
+<i class="fa-solid fa-house"></i>
+
+Dashboard
+
+</a>
+
+<a class="active">
+
+<i class="fa-solid fa-building"></i>
+
+NGO Dashboard
+
+</a>
+
+<a href="#requests">
+
+<i class="fa-solid fa-truck-medical"></i>
+
+Emergency Requests
+
+</a>
+
+<a href="#inventory">
+
+<i class="fa-solid fa-box-open"></i>
+
+Inventory
+
+</a>
+
+<a href="#volunteers">
+
+<i class="fa-solid fa-users"></i>
+
+Volunteers
+
+</a>
+
+<a href="#reports">
+
+<i class="fa-solid fa-chart-line"></i>
+
+Reports
+
+</a>
+
+</nav>
+
+</div>
+
+<div class="user-card">
+
+<div class="avatar">
+
+N
+
+</div>
+
+<div>
+
+<strong id="ngoName">
+
+Loading...
+
+</strong>
+
+<p>
+
+NGO Administrator
+
+</p>
+
+</div>
+
+</div>
+
+</aside>
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="topbar">
+
+<h2>
+
+🏥 NGO Resource Command Center
+
+</h2>
+
+<div class="nav-right">
+
+<div class="nav-icon">
+
+<i class="fa-solid fa-bell"></i>
+
+</div>
+
+<div class="nav-icon">
+
+<i class="fa-solid fa-user"></i>
+
+</div>
+
+<button
+id="logoutBtn"
+class="btn btn-danger">
+
+Logout
+
+</button>
+
+</div>
+
+</header>
+
+<!-- ================= MAIN ================= -->
+
+<main class="main-content">
+
+<section class="dashboard-header">
+
+<div>
+
+<p class="eyebrow">
+
+AI Powered NGO Management
+
+</p>
+
+<h1>
+
+Welcome,
+
+<span id="ngoDisplayName">
+
+NGO
+
+</span>
+
+</h1>
+
+<p>
+
+Manage emergency requests, volunteers, shelters,
+inventory and rescue operations in one place.
+
+</p>
+
+</div>
+
+<button
+class="btn btn-primary">
+
++ Add New Resource
+
+</button>
+
+</section>
+
+<!-- ================= RESOURCE CARDS START ================= -->
+ <!-- ================= NGO RESOURCE STATISTICS ================= -->
+
+<section class="grid-4">
+
+    <div class="stat-card">
+
+        <div class="stat-icon orange">
+
+            <i class="fa-solid fa-bowl-food"></i>
+
+        </div>
+
+        <h2 id="foodStock">
+
+            250
+
+        </h2>
+
+        <p>
+
+            Food Packets
+
+        </p>
+
+    </div>
+
+    <div class="stat-card">
+
+        <div class="stat-icon blue">
+
+            <i class="fa-solid fa-kit-medical"></i>
+
+        </div>
+
+        <h2 id="medicalStock">
+
+            120
+
+        </h2>
+
+        <p>
+
+            Medical Kits
+
+        </p>
+
+    </div>
+
+    <div class="stat-card">
+
+        <div class="stat-icon green">
+
+            <i class="fa-solid fa-house"></i>
+
+        </div>
+
+        <h2 id="shelterCapacity">
+
+            80
+
+        </h2>
+
+        <p>
+
+            Shelter Capacity
+
+        </p>
+
+    </div>
+
+    <div class="stat-card">
+
+        <div class="stat-icon red">
+
+            <i class="fa-solid fa-truck"></i>
+
+        </div>
+
+        <h2 id="vehicleCount">
+
+            15
+
+        </h2>
+
+        <p>
+
+            Rescue Vehicles
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ================= QUICK ACTIONS ================= -->
+
+<section class="grid-4">
+
+    <div class="stat-card">
+
+        <div class="stat-icon blue">
+
+            <i class="fa-solid fa-plus"></i>
+
+        </div>
+
+        <h3 style="margin:15px 0;">
+
+            Resources
+
+        </h3>
+
+        <button
+        class="btn btn-primary">
+
+            Add Resource
+
+        </button>
+
+    </div>
+
+    <div class="stat-card">
+
+        <div class="stat-icon green">
+
+            <i class="fa-solid fa-user-plus"></i>
+
+        </div>
+
+        <h3 style="margin:15px 0;">
+
+            Volunteers
+
+        </h3>
+
+        <button
+        class="btn btn-primary">
+
+            Add Volunteer
+
+        </button>
+
+    </div>
+
+    <div class="stat-card">
+
+        <div class="stat-icon orange">
+
+            <i class="fa-solid fa-house-medical"></i>
+
+        </div>
+
+        <h3 style="margin:15px 0;">
+
+            Shelter
+
+        </h3>
+
+        <button
+        class="btn btn-primary">
+
+            Manage Shelter
+
+        </button>
+
+    </div>
+
+    <div class="stat-card">
+
+        <div class="stat-icon red">
+
+            <i class="fa-solid fa-chart-column"></i>
+
+        </div>
+
+        <h3 style="margin:15px 0;">
+
+            Reports
+
+        </h3>
+
+        <button
+        class="btn btn-primary">
+
+            Generate Report
+
+        </button>
+
+    </div>
+
+</section>
+<!-- ================= REQUESTS + INVENTORY ================= -->
+
+<section class="grid-2">
+
+    <!-- Emergency Requests -->
+
+    <div
+    id="requests"
+    class="panel">
+
+        <h2>
+
+            🚨 Incoming Emergency Requests
+
+        </h2>
+
+        <p style="color:#94a3b8;margin-bottom:20px;">
+
+            Live emergency requests waiting for NGO assistance.
+
+        </p>
+
+        <div
+        id="incomingRequests">
+
+            <div class="alert-item">
+
+                <h3>
+
+                    Flood Relief Camp
+
+                </h3>
+
+                <p>
+
+                    150 citizens require food, shelter and clean drinking water.
+
+                </p>
+
+                <button class="btn btn-primary">
+
+                    Accept Request
+
+                </button>
+
+            </div>
+
+            <div class="alert-item">
+
+                <h3>
+
+                    Medical Camp
+
+                </h3>
+
+                <p>
+
+                    Deploy doctors and emergency medicines immediately.
+
+                </p>
+
+                <button class="btn btn-primary">
+
+                    Dispatch Team
+
+                </button>
+
+            </div>
+
+            <div class="alert-item">
+
+                <h3>
+
+                    Rescue Support
+
+                </h3>
+
+                <p>
+
+                    Volunteers requested for evacuation operation.
+
+                </p>
+
+                <button class="btn btn-primary">
+
+                    Assign Volunteers
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Inventory -->
+
+    <div
+    id="inventory"
+    class="panel">
+
+        <h2>
+
+            📦 Resource Inventory
+
+        </h2>
+
+        <p style="color:#94a3b8;margin-bottom:20px;">
+
+            Current emergency resource availability.
+
+        </p>
+
+        <div class="ai-item">
+
+            <strong>
+
+                🍚 Food Packets
+
+            </strong>
+
+            <p id="foodInventory">
+
+                250 Available
+
+            </p>
+
+        </div>
+
+        <div class="ai-item">
+
+            <strong>
+
+                💊 Medical Kits
+
+            </strong>
+
+            <p id="medicineInventory">
+
+                120 Available
+
+            </p>
+
+        </div>
+
+        <div class="ai-item">
+
+            <strong>
+
+                💧 Water Bottles
+
+            </strong>
+
+            <p id="waterInventory">
+
+                500 Available
+
+            </p>
+
+        </div>
+
+        <div class="ai-item">
+
+            <strong>
+
+                🏠 Shelter Capacity
+
+            </strong>
+
+            <p id="shelterInventory">
+
+                80 People
+
+            </p>
+
+        </div>
+
+        <div class="ai-item">
+
+            <strong>
+
+                🚚 Rescue Vehicles
+
+            </strong>
+
+            <p id="vehicleInventory">
+
+                15 Ready
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= VOLUNTEER MANAGEMENT ================= -->
+
+<section
+id="volunteers"
+class="panel">
+
+    <h2>
+
+        👨‍🚒 Volunteer Management
+
+    </h2>
+
+    <p style="color:#94a3b8;margin-bottom:20px;">
+
+        Track volunteers currently available for rescue operations.
+
+    </p>
+
+    <div class="grid-4">
+
+        <div class="stat-card">
+
+            <div class="stat-icon green">
+
+                <i class="fa-solid fa-user-check"></i>
+
+            </div>
+
+            <h2 id="activeVolunteers">
+
+                42
+
+            </h2>
+
+            <p>
+
+                Active Volunteers
+
+            </p>
+
+        </div>
+
+        <div class="stat-card">
+
+            <div class="stat-icon blue">
+
+                <i class="fa-solid fa-truck-medical"></i>
+
+            </div>
+
+            <h2 id="deployedTeams">
+
+                8
+
+            </h2>
+
+            <p>
+
+                Rescue Teams
+
+            </p>
+
+        </div>
+
+        <div class="stat-card">
+
+            <div class="stat-icon orange">
+
+                <i class="fa-solid fa-clock"></i>
+
+            </div>
+
+            <h2 id="pendingRequests">
+
+                12
+
+            </h2>
+
+            <p>
+
+                Pending Requests
+
+            </p>
+
+        </div>
+
+        <div class="stat-card">
+
+            <div class="stat-icon red">
+
+                <i class="fa-solid fa-heart-circle-check"></i>
+
+            </div>
+
+            <h2 id="citizensSupported">
+
+                380
+
+            </h2>
+
+            <p>
+
+                Citizens Helped
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= OPERATIONS + AI ================= -->
+
+<section
+id="reports"
+class="grid-2">
+
+    <!-- Resource Allocation -->
+
+    <div class="panel">
+
+        <h2>
+
+            📊 Resource Allocation Timeline
+
+        </h2>
+
+        <ul class="timeline">
+
+            <li>
+                ✅ Food packets dispatched to Flood Zone A
+            </li>
+
+            <li>
+                🚑 Medical response team deployed to Sector 5
+            </li>
+
+            <li>
+                🏠 Temporary shelter opened for 80 citizens
+            </li>
+
+            <li>
+                🚚 Water supply vehicles dispatched
+            </li>
+
+            <li>
+                👨‍🚒 Volunteers assigned to evacuation mission
+            </li>
+
+            <li>
+                📦 Relief materials delivered successfully
+            </li>
+
+        </ul>
+
+    </div>
+
+    <!-- AI Assistant -->
+
+    <div class="panel">
+
+        <h2>
+
+            🤖 AI Disaster Assistant
+
+        </h2>
+
+        <div class="ai-item">
+
+            <strong>
+
+                Priority Recommendation
+
+            </strong>
+
+            <p>
+
+                Send medical teams to high-priority emergencies before distributing relief supplies.
+
+            </p>
+
+        </div>
+
+        <div class="ai-item">
+
+            <strong>
+
+                Resource Forecast
+
+            </strong>
+
+            <p>
+
+                Medicine stock may reach the minimum threshold within the next 24 hours.
+
+            </p>
+
+        </div>
+
+        <div class="ai-item">
+
+            <strong>
+
+                Volunteer Deployment
+
+            </strong>
+
+            <p>
+
+                Nearby volunteers are available for immediate assignment.
+
+            </p>
+
+        </div>
+
+        <div class="ai-item">
+
+            <strong>
+
+                Shelter Recommendation
+
+            </strong>
+
+            <p>
+
+                Open an additional temporary shelter in Zone B to avoid overcrowding.
+
+            </p>
+
+        </div>
+
+        <div class="ai-item">
+
+            <strong>
+
+                Weather Alert
+
+            </strong>
+
+            <p>
+
+                Heavy rainfall is expected. Prepare flood relief resources.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= PERFORMANCE ================= -->
+
+<section class="grid-4">
+
+    <div class="stat-card">
+
+        <div class="stat-icon blue">
+
+            <i class="fa-solid fa-hand-holding-heart"></i>
+
+        </div>
+
+        <h2 id="totalRequests">
+
+            145
+
+        </h2>
+
+        <p>
+
+            Requests Handled
+
+        </p>
+
+    </div>
+
+    <div class="stat-card">
+
+        <div class="stat-icon green">
+
+            <i class="fa-solid fa-users"></i>
+
+        </div>
+
+        <h2 id="peopleHelped">
+
+            3200
+
+        </h2>
+
+        <p>
+
+            People Assisted
+
+        </p>
+
+    </div>
+
+    <div class="stat-card">
+
+        <div class="stat-icon orange">
+
+            <i class="fa-solid fa-clock"></i>
+
+        </div>
+
+        <h2 id="responseTime">
+
+            12 min
+
+        </h2>
+
+        <p>
+
+            Average Response
+
+        </p>
+
+    </div>
+
+    <div class="stat-card">
+
+        <div class="stat-icon red">
+
+            <i class="fa-solid fa-star"></i>
+
+        </div>
+
+        <h2>
+
+            ★★★★★
+
+        </h2>
+
+        <p>
+
+            NGO Rating
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer
+style="
+margin-top:40px;
+padding:25px;
+text-align:center;
+color:#94a3b8;
+font-size:14px;">
+
+    <p>
+
+        CrisisConnect AI NGO Dashboard
+
+    </p>
+
+    <p style="margin-top:8px;">
+
+        AI Powered Disaster Resource Management © 2026
+
+    </p>
+
+</footer>
+
+</main>
+<div id="chatbot"></div>
+
+<script type="module" src="../assets/js/chatbot.js"></script>
+
+<script type="module" src="../assets/js/ngo.js"></script>
+</body>
+</html>

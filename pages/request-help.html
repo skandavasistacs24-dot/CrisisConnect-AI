@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>
+Request Emergency | CrisisConnect AI
+</title>
+
+
+<link rel="stylesheet" href="../assets/css/style.css">
+
+
+<link
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+rel="stylesheet">
+
+
+</head>
+
+
+<body>
+
+
+<!-- SIDEBAR -->
+
+<aside class="sidebar">
+
+
+<div>
+
+
+<div class="logo">
+
+
+<div class="logo-icon">
+
+<i class="fa-solid fa-shield-heart"></i>
+
+</div>
+
+
+<div>
+
+<h2>
+CrisisConnect
+</h2>
+
+<p>
+Citizen Portal
+</p>
+
+</div>
+
+
+</div>
+
+
+
+<nav class="menu">
+
+
+<a href="dashboard.html">
+
+<i class="fa-solid fa-house"></i>
+
+Dashboard
+
+</a>
+
+
+<a class="active">
+
+<i class="fa-solid fa-triangle-exclamation"></i>
+
+Emergency
+
+</a>
+
+
+<a href="track-request.html">
+
+<i class="fa-solid fa-route"></i>
+
+Track Rescue
+
+</a>
+
+
+<a>
+
+<i class="fa-solid fa-phone"></i>
+
+Contacts
+
+</a>
+
+
+</nav>
+
+
+</div>
+
+
+</aside>
+
+
+
+
+
+<!-- NAVBAR -->
+
+
+<header class="topbar">
+
+
+<h2>
+🚨 Report Emergency
+</h2>
+
+
+<div class="nav-right">
+
+
+<div class="nav-icon">
+
+<i class="fa-solid fa-bell"></i>
+
+</div>
+
+
+<div class="nav-icon">
+
+<i class="fa-solid fa-user"></i>
+
+</div>
+
+
+</div>
+
+
+</header>
+
+
+
+
+
+
+
+<main class="main-content">
+
+
+
+<section class="dashboard-header">
+
+
+<div>
+
+<p class="eyebrow">
+Emergency Support
+</p>
+
+
+<h1>
+Request Immediate Help
+</h1>
+
+
+<p>
+AI will analyze your emergency and find the best response team.
+</p>
+
+
+</div>
+
+
+
+<button class="btn btn-danger pulse">
+
+🚨 SOS
+
+</button>
+
+
+</section>
+
+
+
+
+
+
+<section class="grid-2">
+
+
+
+<!-- FORM -->
+
+
+<div class="panel">
+
+
+<h2>
+📝 Emergency Details
+</h2>
+
+
+
+<form id="requestForm">
+
+
+
+<label>
+
+Emergency Title
+
+<input
+
+id="title"
+
+placeholder="Example: Medical emergency"
+
+required
+
+>
+
+</label>
+
+
+
+
+
+<label>
+
+Category
+
+
+<select id="category">
+
+
+<option>
+Medical Emergency
+</option>
+
+
+<option>
+Fire
+</option>
+
+
+<option>
+Flood
+</option>
+
+
+<option>
+Accident
+</option>
+
+
+<option>
+Earthquake
+</option>
+
+
+<option>
+Missing Person
+</option>
+
+
+<option>
+Other
+</option>
+
+
+</select>
+
+
+</label>
+
+
+
+
+
+
+<label>
+
+Priority
+
+
+<select id="priority">
+
+
+<option>
+Critical
+</option>
+
+
+<option>
+High
+</option>
+
+
+<option>
+Medium
+</option>
+
+
+<option>
+Low
+</option>
+
+
+</select>
+
+
+</label>
+
+
+
+
+
+
+
+<label>
+
+Description
+
+
+<textarea
+
+id="description"
+
+rows="5"
+
+placeholder="Explain your situation..."
+
+required>
+
+</textarea>
+
+
+</label>
+
+
+
+
+
+
+<label>
+
+Location
+
+
+<input
+
+id="location"
+
+placeholder="Your location"
+
+required
+
+>
+
+
+</label>
+
+
+
+<button
+
+type="button"
+
+id="gpsBtn"
+
+class="btn btn-primary"
+
+>
+
+📍 Capture Current Location
+
+</button>
+
+
+
+
+
+
+
+<label>
+
+Contact Number
+
+
+<input
+
+id="contact"
+
+placeholder="9876543210"
+
+>
+
+</label>
+
+
+
+
+
+
+
+<label>
+
+People Affected
+
+
+<input
+
+id="peopleAffected"
+
+type="number"
+
+value="1"
+
+>
+
+</label>
+
+
+
+
+
+
+
+<label>
+
+Upload Image
+
+
+<input
+
+id="image"
+
+type="file"
+
+accept="image/*"
+
+>
+
+</label>
+
+
+
+
+
+
+<button
+
+type="submit"
+
+class="btn btn-danger"
+
+>
+
+🚨 Submit Emergency
+
+</button>
+
+
+
+</form>
+
+
+
+
+<p id="statusMessage"></p>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- AI PANEL -->
+
+
+<div class="panel">
+
+
+<h2>
+
+🤖 AI Emergency Analysis
+
+</h2>
+
+
+
+<div class="ai-item">
+
+
+<strong>
+Category
+</strong>
+
+
+<p id="aiCategory">
+
+Waiting...
+
+</p>
+
+
+</div>
+
+
+
+
+
+<div class="ai-item">
+
+
+<strong>
+Priority
+</strong>
+
+
+<p id="aiPriority">
+
+Waiting...
+
+</p>
+
+
+</div>
+
+
+
+
+
+<div class="ai-item">
+
+
+<strong>
+Resources
+</strong>
+
+
+<p id="aiResources">
+
+Waiting...
+
+</p>
+
+
+</div>
+
+
+
+
+
+
+<div class="ai-item">
+
+
+<strong>
+Safety Advice
+</strong>
+
+
+<p id="aiAdvice">
+
+Waiting...
+
+</p>
+
+
+</div>
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+</main>
+
+
+
+
+
+<script type="module" src="../assets/js/request-help.js"></script>
+
+<div id="chatbot"></div>
+
+<script type="module" src="../assets/js/chatbot.js"></script>
+</body>
+
+
+</html>
